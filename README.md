@@ -1,16 +1,81 @@
-# React + Vite
+# Pager Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Pager Application is a responsive web application developed using React and Vite. It provides a simple, fast, and user-friendly interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Clean and responsive user interface
+- Fast page navigation
+- Reusable React components
+- Mobile-friendly design
+- Simple and easy-to-use layout
+- Fast performance using Vite
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- Vite
+- JavaScript
+- HTML5
+- CSS3
 
-## Expanding the ESLint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+
+```bash
+git clone https://github.com/vishalYadav89/pager-application.git
+```
+
+2. Open the project folder:
+
+```bash
+cd pager-application
+```
+
+3. Install the required dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL displayed in the terminal, usually:
+
+```text
+http://localhost:5173
+```
+
+## Production Build
+
+Create a production-ready build:
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+## Repository
+
+[Pager Application GitHub Repository](https://github.com/vishalYadav89/pager-application)
+
+## Author
+
+**Vishal Anna Yadav**
+
+B.Tech Computer Engineering Student  
+Sandip Institute of Technology and Research Centre, Nashik
+
+## License
+
+This project was created for educational and learning purposes.
